@@ -1,0 +1,16 @@
+instances:
+  - url: new-docs.docs.dev.buildwithfern.com
+
+title: Petstore Orders
+
+navigation:
+  - section: Get started
+    contents:
+      - page: Introduction
+        path: ./pages/introduction.mdx
+      - page: Quickstart
+        path: ./pages/quickstart.mdx
+  - api: API Reference
+
+colors:
+  accent-primary: "#2E8B57"
