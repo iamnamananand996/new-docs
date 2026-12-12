@@ -5,13 +5,14 @@ title: Petstore Orders
 
 navigation:
   - section: aaaaaa
+    icon: car
     contents:
       - page: q11111
         path: ./docs/pages/aaaaaa11111.mdx
       - page: aaaaaaaa
         path: ./docs/pages/aaaaaa.mdx
-      - page: "22222222222"
-        path: ./docs/pages/aaaaaa/22222222222.mdx
+      - page: "22222222222 (copy)"
+        path: ./docs/pages/aaaaaa/22222222222-copy.mdx
       - page: qqqqqqqqqqqqqq
         path: ./docs/pages/aaaaaa/qqqqqqqqqqqqqq.mdx
       - page: q11111
@@ -22,6 +23,10 @@ navigation:
         path: ./docs/pages/aaaaaa.mdx
       - page: qqq3333333
         path: ./docs/pages/aaaaaa/qqq3333333.mdx
+      - section: redddd
+        contents:
+          - page: "22222222222"
+            path: ./docs/pages/aaaaaa/22222222222.mdx
   - section: Get started
     contents:
       - page: Introduction
