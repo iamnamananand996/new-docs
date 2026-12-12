@@ -14,7 +14,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Install Fern CLI tool
-        run: npm install -g @fern-api/fern-api-beta
+        run: npm install -g @fern-api/fern-api-dev
 
       - name: Publish Docs
         env:
