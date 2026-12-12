@@ -10,6 +10,8 @@ navigation:
         path: ./pages/introduction.mdx
       - page: Quickstart
         path: ./pages/quickstart.mdx
+      - page: bbbb
+        path: ./pages/bbbb.mdx
       - page: Card examples
         path: ./pages/card-examples.mdx
   - section: aaaaaa
