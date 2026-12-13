@@ -156,3 +156,5 @@ Once you're up and running, tailor your docs to match your brand and product:
 ## Support
 
 Need help? [Set up a call](https://buildwithfern.com/contact?utm_source=github&utm_medium=readme&utm_campaign=docs-starter-openapi&utm_content=support) with an expert or email us at [support@buildwithfern.com](mailto:support@buildwithfern.com).
+
+SV07 external commit marker
