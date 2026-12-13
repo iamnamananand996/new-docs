@@ -27,6 +27,10 @@ navigation:
             path: ./docs/pages/aaaaaa/accccccccc.mdx
           - page: qqqqqqqqqqqqqq
             path: ./docs/pages/aaaaaa/qqqqqqqqqqqqqq.mdx
+  - section: mmmmmm
+    contents:
+      - page: mmmmmm
+        path: ./docs/pages/888888.mdx
   - section: Get started
     contents:
       - page: Introduction
@@ -37,6 +41,8 @@ navigation:
         path: ./pages/card-examples.mdx
       - page: Quickstart
         path: ./pages/quickstart.mdx
+      - page: SV12 test page
+        path: ./pages/sv12-test-page.mdx
       - section: new
         contents: []
   - api: API Reference
@@ -44,10 +50,6 @@ navigation:
     contents: []
   - section: tests-section
     contents: []
-  - section: mmmmmm
-    contents:
-      - page: mmmmmm
-        path: ./docs/pages/888888.mdx
   - section: mmmmmmm
     contents: []
 
