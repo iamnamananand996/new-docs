@@ -1,0 +1,9 @@
+navigation:
+  - section: Orders
+    contents:
+      - page: Orders overview
+        path: ../orders/overview.mdx
+      - page: Place an order
+        path: ../orders/place-an-order.mdx
+  - folder: ../folder-guides
+    title: Folder guides

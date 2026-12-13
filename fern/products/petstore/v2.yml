@@ -1,0 +1,47 @@
+navigation:
+  - section: aaaaaa
+    icon: car
+    contents:
+      - page: q11111
+        path: ../../docs/pages/aaaaaa11111.mdx
+      - page: aaaaaaaa
+        path: ../../docs/pages/aaaaaa.mdx
+      - page: "22222222222 (copy)"
+        path: ../../docs/pages/aaaaaa/22222222222-copy.mdx
+      - page: q11111
+        path: ../../docs/pages/aaaaaa11111.mdx
+      - section: redddd
+        contents:
+          - page: qqq3333333
+            path: ../../docs/pages/aaaaaa/qqq3333333.mdx
+          - page: aaaaaaaa
+            path: ../../docs/pages/aaaaaa.mdx
+          - page: "22222222222"
+            path: ../../docs/pages/aaaaaa/22222222222.mdx
+          - page: accccccccc
+            path: ../../docs/pages/aaaaaa/accccccccc.mdx
+          - page: qqqqqqqqqqqqqq
+            path: ../../docs/pages/aaaaaa/qqqqqqqqqqqqqq.mdx
+  - section: Get started
+    contents:
+      - page: Introduction
+        path: ../../pages/introduction.mdx
+      - page: bbbb
+        path: ../../pages/bbbb.mdx
+      - page: Card examples
+        path: ../../pages/card-examples.mdx
+      - page: Quickstart
+        path: ../../pages/quickstart.mdx
+      - section: new
+        contents: []
+  - api: API Reference
+  - section: tests-sesction
+    contents: []
+  - section: tests-section
+    contents: []
+  - section: mmmmmm
+    contents:
+      - page: mmmmmm
+        path: ../../docs/pages/888888.mdx
+  - section: mmmmmmm
+    contents: []

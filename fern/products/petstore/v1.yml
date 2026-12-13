@@ -1,0 +1,12 @@
+navigation:
+  - section: Get started
+    contents:
+      - page: Introduction
+        path: ../../pages/introduction.mdx
+      - page: Quickstart
+        path: ../../pages/quickstart.mdx
+  - section: Guides v1
+    contents:
+      - page: Card examples
+        path: ../../pages/card-examples.mdx
+  - api: API Reference
