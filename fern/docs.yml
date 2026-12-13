@@ -27,6 +27,10 @@ navigation:
             path: ./docs/pages/aaaaaa/accccccccc.mdx
           - page: qqqqqqqqqqqqqq
             path: ./docs/pages/aaaaaa/qqqqqqqqqqqqqq.mdx
+  - section: mmmmmm
+    contents:
+      - page: mmmmmm
+        path: ./docs/pages/888888.mdx
   - section: Get started
     contents:
       - page: Introduction
@@ -44,10 +48,6 @@ navigation:
     contents: []
   - section: tests-section
     contents: []
-  - section: mmmmmm
-    contents:
-      - page: mmmmmm
-        path: ./docs/pages/888888.mdx
   - section: mmmmmmm
     contents: []
 
