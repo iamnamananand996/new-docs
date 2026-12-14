@@ -19,6 +19,10 @@ products:
     slug: orders
     subtitle: Unversioned product with a folder section
     path: ./products/orders.yml
+  - display-name: Tabbed
+    slug: tabbed
+    subtitle: Unversioned product with tabs
+    path: ./products/tabbed.yml
 
 colors:
   accent-primary: "#2E8B57"
