@@ -1,0 +1,23 @@
+tabs:
+  guides:
+    display-name: Guides
+    slug: guides
+  reference:
+    display-name: Reference
+    slug: reference
+
+navigation:
+  - tab: guides
+    layout:
+      - section: Tabbed guides
+        contents:
+          - page: Tabbed overview
+            path: ../tabbed/overview.mdx
+          - page: Tabbed setup
+            path: ../tabbed/setup.mdx
+  - tab: reference
+    layout:
+      - section: Tabbed reference
+        contents:
+          - page: Tabbed glossary
+            path: ../tabbed/glossary.mdx
