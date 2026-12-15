@@ -5,6 +5,8 @@ navigation:
         path: ../../pages/introduction.mdx
       - page: Quickstart
         path: ../../pages/quickstart.mdx
+      - page: E2E save 1797348755337
+        path: ../../pages/e2e-save-1797348755337.mdx
   - section: Guides v1
     contents:
       - page: Card examples
