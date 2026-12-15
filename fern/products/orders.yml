@@ -5,5 +5,7 @@ navigation:
         path: ../orders/overview.mdx
       - page: Place an order
         path: ../orders/place-an-order.mdx
+      - page: E2E save 1797348381762
+        path: ../orders/e2e-save-1797348381762.mdx
   - folder: ../folder-guides
     title: Folder guides
