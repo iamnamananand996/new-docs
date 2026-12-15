@@ -15,6 +15,8 @@ navigation:
             path: ../tabbed/overview.mdx
           - page: Tabbed setup
             path: ../tabbed/setup.mdx
+          - page: E2E save 1797358011598
+            path: ../tabbed/e2e-save-1797358011598.mdx
   - tab: reference
     layout:
       - section: Tabbed reference
