@@ -5,5 +5,8 @@ navigation:
         path: ../orders/overview.mdx
       - page: Place an order
         path: ../orders/place-an-order.mdx
+      - page: Refund an order
+        path: ../orders/refund-an-order.mdx
+        hidden: true
   - folder: ../folder-guides
     title: Folder guides
