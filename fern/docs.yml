@@ -26,3 +26,6 @@ products:
 
 colors:
   accent-primary: "#2E8B57"
+logo:
+  light: assets/e2e-logo-black-ae9dd621.svg
+  dark: assets/e2e-logo-white-ccec9ba5.svg
