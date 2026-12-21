@@ -8,10 +8,10 @@ navigation:
         path: ../../docs/pages/aaaaaa.mdx
       - page: "22222222222 (copy)"
         path: ../../docs/pages/aaaaaa/22222222222-copy.mdx
-      - page: q11111
-        path: ../../docs/pages/aaaaaa11111.mdx
       - section: redddd
         contents:
+          - page: q11111
+            path: ../../docs/pages/aaaaaa11111.mdx
           - page: qqq3333333
             path: ../../docs/pages/aaaaaa/qqq3333333.mdx
           - page: aaaaaaaa
@@ -24,10 +24,10 @@ navigation:
             path: ../../docs/pages/aaaaaa/qqqqqqqqqqqqqq.mdx
   - section: Get started
     contents:
-      - page: Introduction
-        path: ../../pages/introduction.mdx
       - page: bbbb
         path: ../../pages/bbbb.mdx
+      - page: Introduction
+        path: ../../pages/introduction.mdx
       - page: Card examples
         path: ../../pages/card-examples.mdx
       - page: Quickstart
