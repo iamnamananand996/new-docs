@@ -34,3 +34,5 @@ navigation:
 
 colors:
   accent-primary: "#2E8B57"
+layout:
+  api-reference-layout: cards
