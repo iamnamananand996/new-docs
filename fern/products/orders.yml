@@ -1,9 +1,13 @@
 navigation:
   - section: Orders
     contents:
+      - page: SV04 page
+        path: ../orders/sv04-page.mdx
       - page: Orders overview
         path: ../orders/overview.mdx
-      - page: Place an order
-        path: ../orders/place-an-order.mdx
   - folder: ../folder-guides
     title: Folder guides
+  - section: SV04 section
+    contents:
+      - page: SV04 extra
+        path: ../docs/pages/sv-04-section/sv04-extra.mdx
